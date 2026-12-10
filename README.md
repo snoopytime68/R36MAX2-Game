@@ -1,7 +1,7 @@
 Steps to make a game
 -[X] --experiment with shapes first
--[ ] --learn how to randomize
--[ ] --make the game delete and create another frame
+-[X] --make the game delete and create another frame -- does it automatically
+-[X] --learn how to use math.random
 -[ ] --add controls
 -[ ] --Create an asteroid shooter clone
 -[ ] --Learn how to get the game running in my browser
