@@ -1,5 +1,5 @@
 Steps to make a game
--[ ] --experiment with shapes first
+-[X] --experiment with shapes first
 -[ ] --learn how to randomize
 -[ ] --make the game delete and create another frame
 -[ ] --add controls
