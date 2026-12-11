@@ -284,6 +284,6 @@ Module.expectedDataFileDownloads++;
     }
 
   }
-  loadPackage({"package_uuid":"175b6ccb-5057-43c3-847b-3408385785c5","remote_package_size":1589,"files":[{"filename":"/conf.lua","crunched":0,"start":0,"end":558,"audio":false},{"filename":"/main.lua","crunched":0,"start":558,"end":1589,"audio":false}]});
+  loadPackage({"package_uuid":"c304cb2e-c497-41d8-9ac4-d7c812023f0d","remote_package_size":2687,"files":[{"filename":"/conf.lua","crunched":0,"start":0,"end":558,"audio":false},{"filename":"/main.lua","crunched":0,"start":558,"end":2687,"audio":false}]});
 
 })();
